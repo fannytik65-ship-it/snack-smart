@@ -1,0 +1,4 @@
+[27-Nov-2026 11:21:10 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in C:\Users\fanny\Local Sites\snack-smart\app\public\wp-content\plugins\elementor\modules\interactions\interactions-frontend-handler.php on line 61
+[06-Dec-2026 16:17:42 UTC] PHP Warning:  Undefined array key "url" in C:\Users\fanny\Local Sites\snack-smart\app\public\wp-content\plugins\wpforms-lite\src\Forms\IconChoices.php on line 127
+[06-Dec-2026 16:17:42 UTC] PHP Warning:  Undefined array key "path" in C:\Users\fanny\Local Sites\snack-smart\app\public\wp-content\plugins\wpforms-lite\src\Forms\IconChoices.php on line 128
+[06-Dec-2026 18:42:54 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in C:\Users\fanny\Local Sites\snack-smart\app\public\wp-content\plugins\elementor\modules\interactions\interactions-frontend-handler.php on line 61
